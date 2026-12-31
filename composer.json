@@ -20,7 +20,7 @@
         "flarum-extension": {
             "title": "Automatio Research",
             "category": "feature",
-            "icon": { "name": "fas fa-search", "backgroundColor": "#18181b", "color": "#fff" }
+            "icon": { "image": "icon.svg", "backgroundColor": "#111111", "backgroundSize": "76%", "backgroundRepeat": "no-repeat", "backgroundPosition": "center" }
         }
     },
     "minimum-stability": "dev",
